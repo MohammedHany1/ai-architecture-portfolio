@@ -1,0 +1,12 @@
+{
+  "BW-100231": {"customer": "cust_001", "status": "delivered", "placed": "2026-12-22", "delivered": "2026-12-26", "payment": "card",
+                "items": [{"sku": "DRS-001", "name": "Linen midi dress", "category": "dress", "price_aed": 149.0, "on_sale": false, "final_sale": false}]},
+  "BW-100232": {"customer": "cust_001", "status": "delivered", "placed": "2026-12-05", "delivered": "2026-12-10", "payment": "card",
+                "items": [{"sku": "JNS-014", "name": "Straight-leg jeans", "category": "jeans", "price_aed": 199.0, "on_sale": false, "final_sale": false}]},
+  "BW-100233": {"customer": "cust_001", "status": "shipped", "placed": "2026-12-29", "delivered": null, "eta": "2027-01-02", "payment": "cod",
+                "items": [{"sku": "SHR-220", "name": "Oxford shirt", "category": "shirt", "price_aed": 89.0, "on_sale": true, "final_sale": false}]},
+  "BW-100234": {"customer": "cust_001", "status": "delivered", "placed": "2026-12-24", "delivered": "2026-12-28", "payment": "card",
+                "items": [{"sku": "SWM-031", "name": "Printed swimsuit", "category": "swimwear", "price_aed": 120.0, "on_sale": true, "final_sale": true}]},
+  "BW-200555": {"customer": "cust_002", "status": "delivered", "placed": "2026-12-20", "delivered": "2026-12-23", "payment": "card",
+                "items": [{"sku": "ABY-007", "name": "Embroidered abaya", "category": "abaya", "price_aed": 450.0, "on_sale": false, "final_sale": false}]}
+}

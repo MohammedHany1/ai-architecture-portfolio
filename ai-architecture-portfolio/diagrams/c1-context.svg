@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="520" viewBox="0 0 980 520" font-family="Arial, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#444"/></marker></defs>
+<rect width="980" height="520" fill="white"/>
+<text x="490.0" y="26" text-anchor="middle" font-size="16" font-weight="bold">C1 System Context: Badawy Wear AI Platform (UAE)</text>
+<line x1="220" y1="95" x2="360" y2="95" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="480" y1="130" x2="480" y2="230" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="571" y1="230" x2="774" y2="130" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="740" y1="275" x2="600" y2="275" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="583" y1="320" x2="765" y2="400" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="368" y1="320" x2="218" y2="380" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="40" y="60" width="180" height="70" rx="6" fill="#08427b" stroke="#222"/>
+<text x="130.0" y="92" text-anchor="middle" font-size="12" fill="white">Shopper</text>
+<text x="130.0" y="106" text-anchor="middle" font-size="10" font-style="italic" fill="white">Arabic / English</text>
+<rect x="40" y="380" width="180" height="70" rx="6" fill="#08427b" stroke="#222"/>
+<text x="130.0" y="412" text-anchor="middle" font-size="12" fill="white">Support Agent</text>
+<text x="130.0" y="426" text-anchor="middle" font-size="10" font-style="italic" fill="white">approves refunds</text>
+<rect x="360" y="60" width="240" height="70" rx="6" fill="#1168bd" stroke="#222"/>
+<text x="480.0" y="92" text-anchor="middle" font-size="12" fill="white">Badawy Storefront (Web/App)</text>
+<text x="480.0" y="106" text-anchor="middle" font-size="10" font-style="italic" fill="white">existing e-commerce site</text>
+<rect x="360" y="230" width="240" height="90" rx="6" fill="#1168bd" stroke="#222"/>
+<text x="480.0" y="272" text-anchor="middle" font-size="12" fill="white">Badawy AI Platform</text>
+<text x="480.0" y="286" text-anchor="middle" font-size="10" font-style="italic" fill="white">recommendations + policy &amp; refund assistant</text>
+<rect x="740" y="60" width="210" height="70" rx="6" fill="#7a7a7a" stroke="#222"/>
+<text x="845.0" y="92" text-anchor="middle" font-size="12" fill="white">Order &amp; Customer System</text>
+<text x="845.0" y="106" text-anchor="middle" font-size="10" font-style="italic" fill="white">system of record</text>
+<rect x="740" y="240" width="210" height="70" rx="6" fill="#7a7a7a" stroke="#222"/>
+<text x="845.0" y="279" text-anchor="middle" font-size="12" fill="white">Policy CMS</text>
+<rect x="740" y="400" width="210" height="70" rx="6" fill="#7a7a7a" stroke="#222"/>
+<text x="845.0" y="432" text-anchor="middle" font-size="12" fill="white">Azure OpenAI (hosted LLM)</text>
+<text x="845.0" y="446" text-anchor="middle" font-size="10" font-style="italic" fill="white">UAE North deployment</text>
+<text x="290" y="90" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">browses, asks questions</text>
+<text x="480" y="184" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">reco + chat API, click events</text>
+<text x="673" y="184" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">read-only lookups</text>
+<text x="670" y="270" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">policy updates</text>
+<text x="674" y="364" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">masked prompts</text>
+<text x="292" y="354" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">escalations, refund proposals</text>
+</svg>

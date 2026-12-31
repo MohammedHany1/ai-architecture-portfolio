@@ -1,0 +1,57 @@
+[
+  {"policy_id": "returns", "section_id": "returns-1", "lang": "en", "version": "3.2", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "returns",
+   "title": "Standard returns",
+   "text": "You can return most items within 14 days of delivery. Items must be unworn, unwashed and have the original tags attached. Returns are free for all orders delivered in the UAE; book a courier pickup from My Orders."},
+  {"policy_id": "returns", "section_id": "returns-1", "lang": "ar", "version": "3.2", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "returns",
+   "title": "الإرجاع العادي",
+   "text": "يمكنك إرجاع معظم المنتجات خلال 14 يوما من تاريخ التوصيل. يجب أن تكون المنتجات غير ملبوسة وغير مغسولة ومع البطاقات الأصلية. الإرجاع مجاني لجميع الطلبات داخل الإمارات، ويمكنك حجز استلام المندوب من صفحة طلباتي."},
+
+  {"policy_id": "returns", "section_id": "returns-2", "lang": "en", "version": "3.2", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "returns",
+   "title": "Sale items",
+   "text": "Discounted items can be returned within 7 days of delivery. Items marked Final Sale cannot be returned or exchanged."},
+  {"policy_id": "returns", "section_id": "returns-2", "lang": "ar", "version": "3.2", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "returns",
+   "title": "منتجات التخفيضات",
+   "text": "يمكن إرجاع المنتجات المخفضة خلال 7 أيام من تاريخ التوصيل. المنتجات المعلّمة بعبارة بيع نهائي لا يمكن إرجاعها أو استبدالها."},
+
+  {"policy_id": "returns", "section_id": "returns-3", "lang": "en", "version": "3.2", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "returns",
+   "title": "Non-returnable items",
+   "text": "For hygiene reasons we cannot accept returns of underwear, swimwear or pierced earrings. Personalised items cannot be returned unless they arrive damaged."},
+  {"policy_id": "returns", "section_id": "returns-3", "lang": "ar", "version": "3.2", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "returns",
+   "title": "منتجات غير قابلة للإرجاع",
+   "text": "لأسباب صحية لا نقبل إرجاع الملابس الداخلية وملابس السباحة والأقراط. المنتجات المخصصة لا يمكن إرجاعها إلا إذا وصلت تالفة."},
+
+  {"policy_id": "refunds", "section_id": "refunds-1", "lang": "en", "version": "2.0", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "refunds",
+   "title": "How refunds are paid",
+   "text": "Refunds (your money back) go to the original payment method within 5 to 7 business days after we inspect the returned item. Cash on delivery orders are refunded as store credit, or by bank transfer within 7 business days if you ask."},
+  {"policy_id": "refunds", "section_id": "refunds-1", "lang": "ar", "version": "2.0", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "refunds",
+   "title": "طريقة استرداد المبلغ",
+   "text": "يُعاد المبلغ (استرداد أموالك) إلى وسيلة الدفع الأصلية خلال 5 إلى 7 أيام عمل بعد فحص المنتج المرتجع. طلبات الدفع عند الاستلام تُسترد كرصيد في المتجر، أو بتحويل بنكي خلال 7 أيام عمل عند الطلب."},
+
+  {"policy_id": "refunds", "section_id": "refunds-2", "lang": "en", "version": "2.0", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "refunds",
+   "title": "Damaged or wrong items",
+   "text": "If an item arrives damaged or you received the wrong item, report it within 48 hours of delivery with a photo. We refund the full amount including any delivery fee."},
+  {"policy_id": "refunds", "section_id": "refunds-2", "lang": "ar", "version": "2.0", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "refunds",
+   "title": "المنتجات التالفة أو الخاطئة",
+   "text": "إذا وصل المنتج تالفا أو استلمت منتجا خاطئا، أبلغنا خلال 48 ساعة من التوصيل مع صورة. نعيد كامل المبلغ بما في ذلك رسوم التوصيل."},
+
+  {"policy_id": "shipping", "section_id": "shipping-1", "lang": "en", "version": "1.4", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "shipping",
+   "title": "UAE delivery",
+   "text": "Delivery within the UAE takes 1 to 3 business days. Delivery is free on orders over AED 200; otherwise the delivery fee is AED 15."},
+  {"policy_id": "shipping", "section_id": "shipping-1", "lang": "ar", "version": "1.4", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "shipping",
+   "title": "التوصيل داخل الإمارات",
+   "text": "يستغرق التوصيل داخل الإمارات من 1 إلى 3 أيام عمل. التوصيل مجاني للطلبات التي تزيد عن 200 درهم، وإلا فرسوم التوصيل 15 درهما."},
+
+  {"policy_id": "exchanges", "section_id": "exchanges-1", "lang": "en", "version": "1.1", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "exchanges",
+   "title": "Size exchanges",
+   "text": "You can exchange an item for a different size once, free of charge, within 14 days of delivery, subject to stock."},
+  {"policy_id": "exchanges", "section_id": "exchanges-1", "lang": "ar", "version": "1.1", "effective_from": "2026-01-01", "effective_to": "9999-12-31", "market": "AE", "category": "exchanges",
+   "title": "استبدال المقاس",
+   "text": "يمكنك استبدال المنتج بمقاس آخر مرة واحدة مجانا خلال 14 يوما من التوصيل، حسب توفر المخزون."},
+
+  {"policy_id": "promo-ramadan-2026", "section_id": "promo-ramadan-2026-1", "lang": "en", "version": "1.0", "effective_from": "2026-02-15", "effective_to": "2026-03-31", "market": "AE", "category": "returns",
+   "title": "Ramadan 2026 extended returns (expired)",
+   "text": "During Ramadan 2026 the return window is extended to 21 days of delivery for all orders."},
+  {"policy_id": "returns-2027", "section_id": "returns-2027-1", "lang": "en", "version": "4.0", "effective_from": "2027-02-01", "effective_to": "9999-12-31", "market": "AE", "category": "returns",
+   "title": "New return window from February 2027 (not yet in force)",
+   "text": "From 1 February 2027 you can return most items within 30 days of delivery."}
+]

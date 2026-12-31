@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1470" height="740" viewBox="0 0 1470 740" font-family="Arial, sans-serif">
+<defs><marker id="a" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0,0 L10,4 L0,8 z" fill="#444"/></marker></defs>
+<rect width="1470" height="740" fill="white"/>
+<text x="735.0" y="26" text-anchor="middle" font-size="16" font-weight="bold">C2 Service Deployment: Azure UAE North (Container Apps)</text>
+<line x1="190" y1="80" x2="230" y2="80" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="400" y1="80" x2="440" y2="80" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="525" y1="110" x2="525" y2="170" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="735" y1="110" x2="735" y2="290" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="525" y1="230" x2="525" y2="290" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="525" y1="410" x2="525" y2="350" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="945" y1="290" x2="945" y2="230" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1155" y1="290" x2="1155" y2="230" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1365" y1="290" x2="1365" y2="230" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="735" y1="350" x2="735" y2="410" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="945" y1="350" x2="945" y2="410" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1155" y1="350" x2="1155" y2="410" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1365" y1="350" x2="1365" y2="410" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="735" y1="470" x2="735" y2="530" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="945" y1="470" x2="945" y2="530" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1155" y1="470" x2="1155" y2="530" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="1365" y1="470" x2="1365" y2="530" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="400" y1="560" x2="440" y2="560" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="610" y1="560" x2="650" y2="560" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<line x1="525" y1="590" x2="525" y2="650" stroke="#444" stroke-width="1.5" marker-end="url(#a)"/>
+<rect x="20" y="50" width="170" height="60" rx="6" fill="#7a7a7a" stroke="#222"/>
+<text x="105.0" y="76" text-anchor="middle" font-size="12" fill="white">Badawy Storefront</text>
+<text x="105.0" y="92" text-anchor="middle" font-size="12" fill="white">(Web/App)</text>
+<rect x="230" y="50" width="170" height="60" rx="6" fill="#c62828" stroke="#222"/>
+<text x="315.0" y="78" text-anchor="middle" font-size="12" fill="white">Front Door + WAF</text>
+<text x="315.0" y="91" text-anchor="middle" font-size="10" font-style="italic" fill="white">global edge</text>
+<rect x="440" y="50" width="380" height="60" rx="6" fill="#1f77b4" stroke="#222"/>
+<text x="630.0" y="78" text-anchor="middle" font-size="12" fill="white">API Management</text>
+<text x="630.0" y="91" text-anchor="middle" font-size="10" font-style="italic" fill="white">auth, rate limits, routing</text>
+<rect x="440" y="170" width="170" height="60" rx="6" fill="#1f77b4" stroke="#222"/>
+<text x="525.0" y="198" text-anchor="middle" font-size="12" fill="white">Reco Service</text>
+<text x="525.0" y="211" text-anchor="middle" font-size="10" font-style="italic" fill="white">online re-rank</text>
+<rect x="860" y="170" width="170" height="60" rx="6" fill="#c62828" stroke="#222"/>
+<text x="945.0" y="198" text-anchor="middle" font-size="12" fill="white">PII Masker</text>
+<text x="945.0" y="211" text-anchor="middle" font-size="10" font-style="italic" fill="white">Arabic + English PII</text>
+<rect x="1070" y="170" width="170" height="60" rx="6" fill="#c62828" stroke="#222"/>
+<text x="1155.0" y="198" text-anchor="middle" font-size="12" fill="white">Output Guard</text>
+<text x="1155.0" y="211" text-anchor="middle" font-size="10" font-style="italic" fill="white">grounding, policy, PII</text>
+<rect x="1280" y="170" width="170" height="60" rx="6" fill="#2a8f2a" stroke="#222"/>
+<text x="1365.0" y="196" text-anchor="middle" font-size="12" fill="white">PostgreSQL (chat</text>
+<text x="1365.0" y="212" text-anchor="middle" font-size="12" fill="white">history)</text>
+<rect x="440" y="290" width="170" height="60" rx="6" fill="#2a8f2a" stroke="#222"/>
+<text x="525.0" y="318" text-anchor="middle" font-size="12" fill="white">Redis Cache</text>
+<text x="525.0" y="331" text-anchor="middle" font-size="10" font-style="italic" fill="white">candidates, sessions</text>
+<rect x="650" y="290" width="800" height="60" rx="6" fill="#1f77b4" stroke="#222"/>
+<text x="1050.0" y="318" text-anchor="middle" font-size="12" fill="white">AI Orchestrator</text>
+<text x="1050.0" y="331" text-anchor="middle" font-size="10" font-style="italic" fill="white">history + compaction, prompt assembly, fallbacks</text>
+<rect x="440" y="410" width="170" height="60" rx="6" fill="#7b4fb0" stroke="#222"/>
+<text x="525.0" y="438" text-anchor="middle" font-size="12" fill="white">Candidate Builder</text>
+<text x="525.0" y="451" text-anchor="middle" font-size="10" font-style="italic" fill="white">Container Apps Job, hourly</text>
+<rect x="650" y="410" width="170" height="60" rx="6" fill="#1f77b4" stroke="#222"/>
+<text x="735.0" y="438" text-anchor="middle" font-size="12" fill="white">Retrieval Service</text>
+<text x="735.0" y="451" text-anchor="middle" font-size="10" font-style="italic" fill="white">hybrid + rerank</text>
+<rect x="860" y="410" width="170" height="60" rx="6" fill="#1f77b4" stroke="#222"/>
+<text x="945.0" y="438" text-anchor="middle" font-size="12" fill="white">LLM Gateway</text>
+<text x="945.0" y="451" text-anchor="middle" font-size="10" font-style="italic" fill="white">pinning, fallback, cost</text>
+<rect x="1070" y="410" width="170" height="60" rx="6" fill="#1f77b4" stroke="#222"/>
+<text x="1155.0" y="438" text-anchor="middle" font-size="12" fill="white">Read-Only Tool Service</text>
+<text x="1155.0" y="451" text-anchor="middle" font-size="10" font-style="italic" fill="white">RBAC scoped</text>
+<rect x="1280" y="410" width="170" height="60" rx="6" fill="#1f77b4" stroke="#222"/>
+<text x="1365.0" y="444" text-anchor="middle" font-size="12" fill="white">Approval Queue (HITL)</text>
+<rect x="230" y="530" width="170" height="60" rx="6" fill="#7a7a7a" stroke="#222"/>
+<text x="315.0" y="564" text-anchor="middle" font-size="12" fill="white">Policy CMS</text>
+<rect x="440" y="530" width="170" height="60" rx="6" fill="#7b4fb0" stroke="#222"/>
+<text x="525.0" y="558" text-anchor="middle" font-size="12" fill="white">Ingestion Job</text>
+<text x="525.0" y="571" text-anchor="middle" font-size="10" font-style="italic" fill="white">Container Apps Job, on change</text>
+<rect x="650" y="530" width="170" height="60" rx="6" fill="#2a8f2a" stroke="#222"/>
+<text x="735.0" y="558" text-anchor="middle" font-size="12" fill="white">Azure AI Search</text>
+<text x="735.0" y="571" text-anchor="middle" font-size="10" font-style="italic" fill="white">hybrid index</text>
+<rect x="860" y="530" width="170" height="60" rx="6" fill="#7a7a7a" stroke="#222"/>
+<text x="945.0" y="550" text-anchor="middle" font-size="12" fill="white">Azure OpenAI (hosted</text>
+<text x="945.0" y="565" text-anchor="middle" font-size="12" fill="white">LLM)</text>
+<text x="945.0" y="578" text-anchor="middle" font-size="10" font-style="italic" fill="white">chat + embedding</text>
+<rect x="1070" y="530" width="170" height="60" rx="6" fill="#7a7a7a" stroke="#222"/>
+<text x="1155.0" y="564" text-anchor="middle" font-size="12" fill="white">Order &amp; Customer System</text>
+<rect x="1280" y="530" width="170" height="60" rx="6" fill="#08427b" stroke="#222"/>
+<text x="1365.0" y="564" text-anchor="middle" font-size="12" fill="white">Support Agent</text>
+<rect x="440" y="650" width="170" height="60" rx="6" fill="#2a8f2a" stroke="#222"/>
+<text x="525.0" y="676" text-anchor="middle" font-size="12" fill="white">Blob Storage (policy</text>
+<text x="525.0" y="692" text-anchor="middle" font-size="12" fill="white">corpus)</text>
+<rect x="860" y="650" width="170" height="60" rx="6" fill="#c62828" stroke="#222"/>
+<text x="945.0" y="678" text-anchor="middle" font-size="12" fill="white">Key Vault</text>
+<text x="945.0" y="691" text-anchor="middle" font-size="10" font-style="italic" fill="white">used by all services</text>
+<rect x="1070" y="650" width="380" height="60" rx="6" fill="#2a8f2a" stroke="#222"/>
+<text x="1260.0" y="678" text-anchor="middle" font-size="12" fill="white">Azure Monitor + Eval Store</text>
+<text x="1260.0" y="691" text-anchor="middle" font-size="10" font-style="italic" fill="white">traces, metrics, feedback from all services</text>
+<text x="210" y="75" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">HTTPS</text>
+<text x="525" y="144" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">reco</text>
+<text x="735" y="204" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">chat</text>
+<text x="525" y="384" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">top-N</text>
+<text x="1365" y="384" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">proposals</text>
+<text x="945" y="504" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">pinned</text>
+<text x="1155" y="504" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">read-only</text>
+<text x="1365" y="504" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">review</text>
+<text x="630" y="555" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">index</text>
+<text x="525" y="624" text-anchor="middle" font-size="10" fill="#222" stroke="white" stroke-width="3" paint-order="stroke">snapshot</text>
+</svg>
